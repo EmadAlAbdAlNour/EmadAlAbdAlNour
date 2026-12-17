@@ -1,8 +1,16 @@
-<h1 align="center">Emad Al-Abd Al-Nour</h1>
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Emad Al-Abd Al-Nour — Independent Full-Stack Developer" width="100%" />
+</p>
 
 <p align="center">
   <strong>Independent full-stack developer</strong><br />
   Building practical web and mobile products from idea to release.
+</p>
+
+<p align="center">
+  <a href="https://github.com/EmadAlAbdAlNour"><img src="https://img.shields.io/badge/GitHub-EmadAlAbdAlNour-0B1018?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
+  <img src="https://img.shields.io/badge/Focus-Product_Engineering-2B7FFF?style=flat" alt="Product Engineering" />
+  <img src="https://img.shields.io/badge/Approach-Quality_First-17263D?style=flat" alt="Quality First" />
 </p>
 
 ---
@@ -27,14 +35,16 @@ I enjoy turning real operational problems into focused software: understanding t
 | [Lift Control](https://github.com/EmadAlAbdAlNour/lift-control) | A web platform for elevator installation and maintenance operations. |
 | [Click Store](https://github.com/EmadAlAbdAlNour/click-store) | A React storefront and administration app backed by an Express API. |
 
-### Tools
+### Tech stack
 
-**JavaScript · React · Node.js · Express · Next.js · PostgreSQL · TypeScript · React Native · Expo · .NET**
+<p>
+  <img src="https://skillicons.dev/icons?i=js,react,nextjs,nodejs,express,postgres,prisma,ts,reactnative,expo,dotnet,git&theme=dark" alt="JavaScript, React, Next.js, Node.js, Express, PostgreSQL, Prisma, TypeScript, React Native, Expo, .NET and Git" />
+</p>
 
 I choose tools based on the problem rather than forcing every project into the same stack.
 
 ---
 
 <p align="center">
-  <em>Focused on useful software, clear architecture, and steady improvement.</em>
+  <sub>Focused on useful software, clear architecture, and steady improvement.</sub>
 </p>
