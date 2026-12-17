@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">EA monogram</title>
+  <defs><linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2B7FFF"/><stop offset="1" stop-color="#79C2FF"/></linearGradient></defs>
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="#0B1018"/>
+  <rect x="9" y="9" width="238" height="238" rx="53" fill="none" stroke="#2B7FFF" stroke-width="3"/>
+  <path d="M57 183V72H112C148 72 166 90 166 119C166 149 146 166 112 166H87" fill="none" stroke="url(#blue)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M122 183L174 72L226 183M143 139H205" fill="none" stroke="#EAF3FF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="57" cy="72" r="7" fill="#79C2FF"/>
+</svg>
