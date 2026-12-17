@@ -31,7 +31,7 @@ My main interests are:
 | Project | Focus |
 | --- | --- |
 | [H-Tech](https://htechsyria.com) | Electronics and computer hardware showroom for the Syrian market. |
-| **Life OS** | Personal workspace for planning, habits, projects, and finances. |
+| [Life OS](https://emad-lifeos.vercel.app/) | Personal workspace for planning, habits, projects, and finances. |
 | **Restaurant System** | Restaurant operations: orders, cashier workflows, and thermal printing. |
 | **Tracker** | Fleet telemetry and operational visibility. |
 | [Lift Control](https://github.com/EmadAlAbdAlNour/lift-control) | Elevator installation and maintenance operations platform. |
