@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Emad Al-Abd Al-Nour — EAN monogram — Independent Full-Stack Developer" width="100%" />
+  <img src="assets/profile-banner.svg?v=2" alt="Emad Al-Abd Al-Nour — EAN — Independent Full-Stack Developer" width="100%" />
 </p>
 
 <p align="center">
-  <strong>Independent full-stack developer</strong><br />
-  Building practical web and mobile products from idea to release.
+  <strong>Independent Full-Stack Developer</strong><br />
+  I turn practical problems into focused web, mobile, and business software.
 </p>
 
 <p align="center">
@@ -15,36 +15,59 @@
 
 ---
 
-### What I work on
+### About
 
-I enjoy turning real operational problems into focused software: understanding the workflow, designing the system, building the product, and improving it through testing and iteration.
+I enjoy owning the full product journey: understanding the real workflow, shaping the architecture, building the interface and backend, then validating the result through testing and iteration.
 
-- **Product engineering** — web applications, APIs, and mobile experiences.
-- **Backend & data** — service design, PostgreSQL, authentication, and reliable business logic.
-- **Quality & operations** — automated testing, CI/CD, deployment, and maintainable documentation.
-- **Arabic-first interfaces** — RTL layouts, localization, and practical UX.
+My main interests are:
+
+- **Product engineering** — useful web applications, APIs, and mobile experiences.
+- **Backend & data** — service design, PostgreSQL, authentication, and reliable business rules.
+- **Systems & operations** — integrations, automation, CI/CD, deployment, and maintainable documentation.
+- **Arabic-first UX** — RTL interfaces, localization, and practical workflows.
 
 ### Selected projects
 
-| Project | What it does |
+| Project | Focus |
 | --- | --- |
-| [H-Tech](https://htechsyria.com) | Inquiry-first electronics and computer hardware showroom for the Syrian market. |
-| **Life OS** | A private personal system for planning, habits, projects, and finances. |
-| **Restaurant System** | A restaurant operations MVP covering orders, cashier workflows, and thermal printing. |
-| **Tracker** | A fleet telemetry and operational visibility platform. |
-| [Lift Control](https://github.com/EmadAlAbdAlNour/lift-control) | A web platform for elevator installation and maintenance operations. |
-| [Click Store](https://github.com/EmadAlAbdAlNour/click-store) | A React storefront and administration app backed by an Express API. |
+| [H-Tech](https://htechsyria.com) | Electronics and computer hardware showroom for the Syrian market. |
+| **Life OS** | Personal workspace for planning, habits, projects, and finances. |
+| **Restaurant System** | Restaurant operations: orders, cashier workflows, and thermal printing. |
+| **Tracker** | Fleet telemetry and operational visibility. |
+| [Lift Control](https://github.com/EmadAlAbdAlNour/lift-control) | Elevator installation and maintenance operations platform. |
+| [Click Store](https://github.com/EmadAlAbdAlNour/click-store) | React storefront and administration app with an Express API. |
 
-### Tech stack
+### Technology
+
+I use different tools across projects instead of forcing everything into one stack.
+
+**Languages & frontend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,react,nextjs,nodejs,express,postgres,prisma,ts,reactnative,expo,dotnet,git&theme=dark" alt="JavaScript, React, Next.js, Node.js, Express, PostgreSQL, Prisma, TypeScript, React Native, Expo, .NET and Git" />
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nextjs,vite,tailwind&theme=dark&perline=8" alt="JavaScript, TypeScript, HTML, CSS, React, Next.js, Vite and Tailwind CSS" />
 </p>
 
-I choose tools based on the problem rather than forcing every project into the same stack.
+**Backend & data**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,postgres,prisma&theme=dark&perline=8" alt="Node.js, Express, .NET, PostgreSQL and Prisma" />
+</p>
+
+**Infrastructure & tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vercel,cloudflare,tauri,rust,docker,githubactions,git,github&theme=dark&perline=8" alt="Vercel, Cloudflare, Tauri, Rust, Docker, GitHub Actions, Git and GitHub" />
+</p>
+
+### How I approach engineering
+
+- **Understand first** — model the real-world workflow before choosing tools.
+- **Keep it maintainable** — clear boundaries, explicit contracts, and useful documentation.
+- **Verify the work** — automated tests and repeatable delivery over assumptions.
+- **Build for people** — straightforward interfaces that solve the actual problem.
 
 ---
 
 <p align="center">
-  <sub>Focused on useful software, clear architecture, and steady improvement.</sub>
+  <sub>Useful software. Clear architecture. Thoughtful engineering.</sub>
 </p>
