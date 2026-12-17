@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
   <title id="title">Emad Al-Abd Al-Nour — EAN — Independent Full-Stack Developer</title>
-  <desc id="desc">A graphite and electric-blue developer identity with a geometric EAN monogram and subtle circuit lines.</desc>
+  <desc id="desc">Graphite and electric-blue developer banner featuring a clear EAN monogram and subtle circuit details.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1018"/><stop offset="1" stop-color="#111D30"/></linearGradient>
     <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2B7FFF"/><stop offset="1" stop-color="#79C2FF"/></linearGradient>
-    <radialGradient id="glow"><stop offset="0" stop-color="#2B7FFF" stop-opacity=".22"/><stop offset="1" stop-color="#2B7FFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#2B7FFF" stop-opacity=".24"/><stop offset="1" stop-color="#2B7FFF" stop-opacity="0"/></radialGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8ABEFF" stroke-opacity=".055" stroke-width="1"/></pattern>
   </defs>
   <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
@@ -17,12 +17,9 @@
   <g fill="#79B9FF" opacity=".8"><circle cx="850" cy="56" r="4"/><circle cx="920" cy="102" r="4"/><circle cx="910" cy="260" r="4"/><circle cx="1030" cy="214" r="4"/><circle cx="1120" cy="78" r="4"/><circle cx="1136" cy="246" r="4"/></g>
   <g transform="translate(72 72)">
     <rect width="176" height="176" rx="38" fill="#101B2B" stroke="#2B7FFF" stroke-opacity=".75" stroke-width="2"/>
-    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M66 53H29V123H68M31 88H61" stroke="url(#blue)" stroke-width="10"/>
-      <path d="M72 123L98 53L124 123M83 96H113" stroke="#EAF3FF" stroke-width="9"/>
-      <path d="M132 123V53L160 123V53" stroke="url(#blue)" stroke-width="10"/>
-    </g>
-    <circle cx="29" cy="53" r="4" fill="#79C2FF"/>
+    <text x="88" y="119" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="61" font-weight="800" letter-spacing="-5" fill="#EAF3FF">EAN</text>
+    <path d="M32 137H144" stroke="url(#blue)" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="32" cy="137" r="4" fill="#79C2FF"/>
   </g>
   <g font-family="Inter,Segoe UI,Arial,sans-serif">
     <text x="300" y="126" fill="#F4F8FF" font-size="43" font-weight="700" letter-spacing="-.8">Emad Al-Abd Al-Nour</text>
