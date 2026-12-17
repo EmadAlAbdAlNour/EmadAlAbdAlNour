@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Emad Al-Abd Al-Nour — Independent Full-Stack Developer" width="100%" />
+  <img src="assets/profile-banner.svg" alt="Emad Al-Abd Al-Nour — EAN monogram — Independent Full-Stack Developer" width="100%" />
 </p>
 
 <p align="center">
